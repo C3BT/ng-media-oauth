@@ -2,7 +2,7 @@
 
 Two static pages that satisfy Google's requirement for a public **app home page**
 and **privacy policy** on the OAuth consent screen of Google Cloud project
-`newsletter-demo-491109` (app name: *NG Media Automation*).
+`newsletter-demo-491109` (app name: *Creativos En Obra Automation*, NG Media Automation until 2026-12-27).
 
 Served by GitHub Pages at **https://oauth.ng-boutique.com**.
 
